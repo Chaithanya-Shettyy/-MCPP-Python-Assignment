@@ -1,29 +1,32 @@
 🖥️ MCPP Python Programming Assignment
 
 👨‍🎓 Student Details
-
+————————————————————————————
 Name	Chaithanya Shetty
 USN	MT26IS076
 Section	F
 Subject	Modern Computing and Python Programming
+
+—————————————————————————————————-
  
-⸻
- 
-📚 Assignment Overview
+📚 Assignment Overview,
+
 This repository contains three Python programming assignments designed to demonstrate fundamental Python concepts, including functions, loops, conditional statements, arithmetic operations, and modules.
-📌 List of Programs
+—————————————————————————————————-———————
+📌 List of Programs,
+
 1. 🧮 Simple Calculator – calculator.py
 2. 🔢 Nested Loop Program – patterns.py
 3. 📦 Python Module Program – mymath.py and main.py
+
+—————————————————————————————————-———————
  
-⸻
- 
-🧮 Q1. Simple Calculator (
-calculator.py
-)
-🎯 Aim
+🧮 Q1. Simple Calculator (calculator.py)
+
+🎯 Aim,
 To develop a menu-driven Python calculator that performs basic arithmetic operations using separate user-defined functions.
-📝 Explanation
+
+📝 Explanation,
 This program implements a simple calculator with five menu options: Addition, Subtraction, Multiplication, Division, and Exit.
 The user selects an operation by entering the corresponding number. The program then accepts two numerical inputs and performs the selected calculation.
 Separate functions are defined for each arithmetic operation:
@@ -32,6 +35,7 @@ Separate functions are defined for each arithmetic operation:
 * multiply() – Performs multiplication of two numbers.
 * divide() – Performs division of two numbers.
 A while loop continuously displays the menu until the user selects the Exit option. The program also handles division by zero by displaying an appropriate error message.
+
 💡 Concepts Used
 * User-defined functions
 * User input and output
@@ -39,16 +43,17 @@ A while loop continuously displays the menu until the user selects the Exit opti
 * while loop
 * Arithmetic operators
 * Division-by-zero handling
+  
 ✅ Conclusion
 Thus, the simple calculator program was successfully developed and executed using Python functions, conditional statements, and a menu-driven approach.
+
+—————————————————————————————————-———————
  
-⸻
- 
-🔢 Q2. Nested Loop Program (
-patterns.py
-)
+🔢 Q2. Nested Loop Program (patterns.py)
+
 🎯 Aim
 To develop a Python program using nested loops to display multiplication tables from 1 to 10 in a structured grid format.
+
 📝 Explanation
 A nested loop is a loop placed inside another loop. It allows repetitive operations to be performed efficiently.
 In this program, the outer for loop iterates from 1 to 10, while the inner for loop also iterates from 1 to 10. Both loops work together to calculate and display multiplication values in a grid format.
@@ -62,18 +67,17 @@ The print() statement with the end="" parameter displays values on the same line
 * Multiplication operator (*)
 * print() function
 * end="" parameter for formatted output
+  
 ✅ Conclusion
 Thus, the nested-loop program was successfully developed and executed to display multiplication tables from 1 to 10 in a neat and organized grid format.
  
-⸻
+—————————————————————————————————-———————
  
-📦 Q3. Python Module Program (
-mymath.py
-and 
-main.py
-)
+📦 Q3. Python Module Program (mymath.py and main.py)
+
 🎯 Aim
 To create a Python module containing user-defined functions and access those functions from another Python program using the import statement.
+
 📝 Explanation
 This program demonstrates the concept of Python modules using two separate files: mymath.py and main.py.
 
@@ -110,15 +114,15 @@ Available Operations:
 ✅ Conclusion
 Thus, the Python module program was successfully developed and executed using two separate files, mymath.py and main.py. It demonstrates how functions can be organized into modules and reused in other Python programs through the import statement.
  
-⸻
+—————————————————————————————————-———————
  
 🏁 Overall Conclusion
 All three Python programming assignments were successfully developed and completed. These programs provided practical experience with fundamental Python programming concepts, including functions, arithmetic operations, loops, nested loops, conditional statements, modules, and code reusability.
 Through these exercises, the basic principles of structured and modular programming were understood and implemented effectively.
+
+—————————————————————————————————-———————
  
-⸻
- 
-📂 Repository Structure
+📂 Repository Structure,
 The repository contains the following files:
 File Name	Description
 calculator.py	🧮 Performs basic arithmetic operations using a menu-driven calculator.
